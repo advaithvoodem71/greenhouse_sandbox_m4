@@ -4,8 +4,6 @@ Course      : ENGR 13100
 Assignment  : Team Project M4: Controller Implementation (Iteration #2)
 Team ID     : Section 224, Team 06
 Author(s)   : Advaith Voodem, Dhruv Mahajan, John Weng, Elisa Enroth
-Actuator owners: heater Dhruv Mahajan / LEDs Elisa Enroth / CO2 valve Advaith Voodem / pump John Weng
-Contributors: Claude (Anthropic), per our AI Use Log
 
 Academic Integrity Statement:
     I/we have not used source code obtained from any other unauthorized
