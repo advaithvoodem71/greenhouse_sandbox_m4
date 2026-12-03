@@ -1,14 +1,14 @@
 """Heater control for the GHU-2 greenhouse (percent power, 0 to 100).
 
-Owner: Dhruv Mahajan
+Owner: Advaith
 """
 
 from .helpers import _clamp
 
 DAY_SETPOINT_C = 23.0
 NIGHT_SETPOINT_C = 18.0
-HEATER_KP = 10.0   # changed from 25 
-HEATER_KI = 0.004 
+HEATER_KP = 8.0   # changed from 25 
+HEATER_KI = 0.03
 
 def update_temperature_setpoint(setpoints):
     """Return 23 degC during the day and 18 degC at night."""

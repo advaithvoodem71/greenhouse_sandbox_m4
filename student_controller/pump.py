@@ -1,6 +1,6 @@
 """Pump control for the GHU-2 greenhouse (percent speed, 0 to 100).
 
-Owner: John Weng
+Owner: Dhruv
 """
 
 from .helpers import _clamp

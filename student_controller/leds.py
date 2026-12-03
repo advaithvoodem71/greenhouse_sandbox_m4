@@ -1,6 +1,6 @@
 """LED control for the GHU-2 greenhouse (percent intensity, 0 to 100).
 
-Owner: Elisa Enroth
+Owner: John
 """
 
 from .helpers import _clamp

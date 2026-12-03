@@ -1,12 +1,12 @@
 """CO2 valve control for the GHU-2 greenhouse (percent open, 0 to 100).
 
-Owner: Advaith Voodem
+Owner: Elisa
 """
 
 from .helpers import _clamp
 
 # constants changed
-CO2_KP = 0.3
+CO2_KP = 0.2
 CO2_MAX_PPM = 1500.0
 CO2_JUMP_PPM = 200.0
 CO2_FROZEN_MAX_PCT = 5.0
